@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useState } from "react";
 
 import TerminalWindow from "@/components/ui/terminal-window";
 import type { Dictionary } from "@/i18n";
@@ -26,7 +26,7 @@ const FIELD_LABEL_CLASS_NAME = "block mb-2 font-mono text-[12px] tracking-[0.1em
 export default function ContactForm({ dict }: { dict: Dictionary }) {
   const t = dict.contact.form;
   const GENERIC_ERROR = t.genericError;
-  const formStartedAtRef = useRef(Date.now());
+  const [formStartedAt, setFormStartedAt] = useState(() => Date.now());
   const [form, setForm] = useState<FormState>(INITIAL_FORM);
   const [submissionState, setSubmissionState] = useState<SubmissionState>("idle");
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -43,7 +43,7 @@ export default function ContactForm({ dict }: { dict: Dictionary }) {
       email: form.email.trim(),
       message: form.message.trim(),
       company: form.company.trim(),
-      startedAt: formStartedAtRef.current,
+      startedAt: formStartedAt,
     };
 
     try {
@@ -62,7 +62,7 @@ export default function ContactForm({ dict }: { dict: Dictionary }) {
       }
 
       setForm(INITIAL_FORM);
-      formStartedAtRef.current = Date.now();
+      setFormStartedAt(Date.now());
       setSubmissionState("success");
     } catch (error) {
       if (error instanceof Error) {
