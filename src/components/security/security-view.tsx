@@ -200,21 +200,19 @@ export default function SecurityView({ dict, locale }: { dict: Dictionary; local
 
           <div className="flex flex-col gap-6">
             <div className={`${CARD_CLASS_NAME} gap-4`}>
-              <span className={`${TEXT_LABEL_CAPS} text-primary-fixed`}>{t.liveProduct}</span>
+              <span className={`${TEXT_LABEL_CAPS} text-primary-fixed`}>{t.featuredProject}</span>
               <h2 className="font-sans text-[20px] font-semibold text-on-surface">OmniSight</h2>
               <p className="font-sans text-[15px] leading-relaxed text-on-surface-variant">
                 {t.omnisightBlurb}
               </p>
-              <a
-                href="https://omnisight.info"
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href={localizePath("/cyber-security/omnisight", locale)}
                 className="mt-auto flex w-fit items-center gap-2 rounded-sm border border-primary-fixed bg-primary-fixed/10 px-4 py-2.5 font-mono text-[13px] text-on-surface transition-colors hover:bg-primary-fixed/20 hover:text-primary-fixed"
               >
-                omnisight.info
-                <span aria-hidden="true">&#8599;</span>
-                <span className="sr-only">{t.opensInNewTab}</span>
-              </a>
+                {t.openWriteUp}
+                <span className="sr-only">: OmniSight</span>
+                <span aria-hidden="true">&rarr;</span>
+              </Link>
             </div>
 
             <TerminalWindow title="root@sec_photo:~" bodyClassName="p-6 md:p-8 flex flex-col justify-end min-h-[180px]">
