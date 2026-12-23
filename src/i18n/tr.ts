@@ -154,10 +154,9 @@ export const tr: Dictionary = {
     employer: "Aktif Yatırım Bankası A.Ş",
     role: "Bilgi Teknolojileri Güvenlik Stajyeri",
     period: "2 Temmuz 2025 – 27 Ağustos 2025",
-    liveProduct: "Canlı ürün",
+    featuredProject: "Öne çıkan proje",
     omnisightBlurb:
-      "Tasarlayıp geliştirdiğim kendi sunucunuzda çalışan ağ görünürlüğü ürününün kendi sitesi var; dokümantasyon, mimari notlar ve gizlilik sınırı orada tam olarak yazılı.",
-    opensInNewTab: "(yeni sekmede açılır)",
+      "Tasarlayıp geliştirdiğim, kendi sunucunuzda çalışan ağ görünürlüğü ürünü. Mimarisini, gizlilik sınırlarını ve bunların maliyetini yazdım.",
     terminal: {
       init: "Güvenlik profili başlatılıyor...",
       compiling: "İlkeler derleniyor... [TAMAM]",

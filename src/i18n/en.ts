@@ -147,10 +147,9 @@ export const en = {
     employer: "Aktif Yatırım Bankası A.Ş",
     role: "Information Technologies Security Intern",
     period: "July 2, 2025 – August 27, 2025",
-    liveProduct: "Live product",
+    featuredProject: "Featured project",
     omnisightBlurb:
-      "The self-hosted network visibility product I design and build has its own site, with the documentation, architecture notes, and privacy boundary written out in full.",
-    opensInNewTab: "(opens in a new tab)",
+      "The self-hosted network visibility product I designed and built. I wrote up its architecture, its privacy boundaries, and what they cost.",
     terminal: {
       init: "Initializing security profile...",
       compiling: "Compiling principles... [OK]",
